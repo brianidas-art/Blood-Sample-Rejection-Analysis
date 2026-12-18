@@ -10,11 +10,6 @@ Reduce the overall specimen rejection rate from 6.5% to under 3.0%
 (cutting adult re-draws from ~6–7/week to less than or equal to 3/week) 
 and establish a clean closeout cutoff for pending end-of-December 2026 entries.
 
-# Edit 
-# Startup Diagnostic Lab: 2025–2026 Specimen Rejection Analysis
-
-A concise data analytics capstone evaluating pre-analytical specimen rejections for a small startup diagnostic laboratory (**~100 adult samples/week**, **onsite Mon–Fri only**, **weekends off**), built for a **3-minute portfolio presentation**.
-
 > **Reporting Cutoff Note:** Data covers **January 1, 2025 – December 19, 2026**. Remaining weekday entries for **December 21–31, 2026 are TBD** and scheduled for a single post-closeout append.
 
 ## 1. Problem Statement
