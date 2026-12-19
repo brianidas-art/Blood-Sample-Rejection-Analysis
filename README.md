@@ -21,7 +21,7 @@ cutting adult re-draws from ~6–7/week to less than or equal to 3/week
 - **Injected Data Issues (for cleaning demonstration):** Duplicate `specimen_id` values, mixed date formats (`YYYY-MM-DD` and `MM/DD/YYYY`), extra spaces/casing in `lab_section`, missing status/reason values, and accidental weekend entries.
 
 ## 3. Methodology 
-1. **Clean & Scope:** Standardize dates, enforce Mon–Fri filtering through `2026-12-19`, deduplicate IDs, normalize section labels, and handle missing values.
+1. **Clean & Scope:** Standardize dates, enforce Mon–Fri filtering through `2026-12-19`, remove duplicate IDs, normalize section labels, and handle missing values.
 2. **Rate-First KPIs:** Compare **Rejection Rate (%)** and **Weekly Re-Draws** so partial 2026 volume does not distort 2025–2026 comparisons.
 3. **Visualize:** Export charts to `images/` comparing baseline vs. target, weekday trends, and top rejection reasons.
 
