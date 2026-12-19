@@ -1,8 +1,8 @@
 # Blood-Sample-Rejection-Analysis
 # Overview
-UHPDDTC's laboratory processes roughly 100 adult samples per week (~5,200 per full year) Monday through Friday.
+UHPDDTC's laboratory processes roughly 100 samples per week (~5,200 per full year) Monday through Friday.
 Across January 2025 through December 19, 2026, the overall pre-analytical specimen rejection rate sits at 6.5%. 
-That's roughly 6–7 adult repeat extractions per week.
+That's about 6–7 repeat extractions per week.
 Weekday records for late December 2026 (Dec 21–31) remain TBD.
 
 # Problem Statement
