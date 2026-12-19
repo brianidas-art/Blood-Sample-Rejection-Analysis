@@ -37,7 +37,7 @@ cutting adult re-draws from ~6–7/week to less than or equal to 3/week
 
 ## Repository Structure
 ```text
-lab-specimen-rejection-2025-2026/
+Blood-Sample-Rejection-Analysis/
 ├── README.md
 ├── data/
 │   ├── raw_lab_rejections_2025_2026_ytd.csv
